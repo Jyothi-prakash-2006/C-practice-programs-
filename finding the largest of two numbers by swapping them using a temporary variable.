@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, temp;
+
+    cout << "Enter two numbers: ";
+    cin >> a >> b;
+
+    if (a < b) {
+        temp = a;
+        a = b;
+        b = temp;
+    }
+
+    cout << "Largest number is: " << a;
+
+    return 0;
+}
