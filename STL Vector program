@@ -1,0 +1,21 @@
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
+int main()
+{
+    vector<int> vec;
+    vec.push_back(23);
+    vec.push_back(45);
+    vec.push_back(607);
+    vec.push_back(506);
+    vec.push_back(24);
+
+    for (int val : vec)
+    {
+        cout << val << endl;
+    }
+
+    return 0;
+}
