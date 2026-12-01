@@ -1,0 +1,15 @@
+#include<iostream>
+#include<utility>
+using namespace std;
+
+int main()
+{
+    pair<int, int> p;
+
+    p = {101, 85};
+
+    cout << "Roll number: " << p.first << endl;
+    cout << "Marks: " << p.second << endl;
+
+    return 0;
+}
