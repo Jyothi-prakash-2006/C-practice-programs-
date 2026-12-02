@@ -1,0 +1,21 @@
+#include<iostream>
+#include<set>
+using namespace std;
+
+int main()
+{
+    set<int> s;
+
+    s.insert(23);
+    s.insert(45);
+    s.insert(12);
+    s.insert(67);
+    s.insert(23);
+
+    for(int x : s)
+    {
+        cout << x << endl;
+    }
+
+    return 0;
+}
